@@ -49,7 +49,7 @@ You can set the key you find comfortable in Settings.
 | Open linked item (a linked file, folder, or URL) | Ctrl+Alt+F12 | ⌃⌥R |
 | Batch convert | Ctrl+Shift+F12 | ⌃⌥B |
 | Save selected text as a shortcut | Ctrl+F11 | ⌃⇧; |
-| Memo | Ctrl+Shift+M | ⌃⌥M |
+| Memo | Ctrl+F10 | ⌃⌥M |
 
 ## Free and Pro
 
