@@ -6,6 +6,10 @@ Type a short code, press a key, and SHORTKEY turns it into the full text. It liv
 
 [Download](https://github.com/bass4th/shortkey/releases/latest) · [Website](https://apptreesoft.com/shortkey/polar/) · [Buy](https://apptreesoft.com/shortkey/polar/#buy) · [User guide](https://apptreesoft.com/shortkey/guide/windows/)
 
+## 치치4키
+
+[키별 사용법과 모드 전환](docs/chichi4.md) · [치치 모드 앱 다운로드 (Mac · Windows)](https://github.com/bass4th/shortkey/releases/tag/chichi4-mode-v7)
+
 ## Download
 
 Get the latest installer from [Releases](https://github.com/bass4th/shortkey/releases/latest).
